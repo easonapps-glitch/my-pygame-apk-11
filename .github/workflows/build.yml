@@ -27,7 +27,6 @@ jobs:
     - name: Initialize Buildozer spec
       run: |
         buildozer init
-        # 修改需求與架構
         sed -i 's/requirements = python3,kivy/requirements = python3,pygame/g' buildozer.spec
         sed -i 's/# android.archs = .*/android.archs = arm64-v8a/g' buildozer.spec
         sed -i 's/# android.accept_sdk_license = False/android.accept_sdk_license = True/g' buildozer.spec
